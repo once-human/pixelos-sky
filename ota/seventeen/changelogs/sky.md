@@ -1,15 +1,13 @@
-## pixelos 17 | 17.0-20261118-2214
+## pixelos 17 | 17.0-20261231-1123
 
-first build on linux 6.6. coming from the october (5.10) build: clean install, this update can't be installed over it.
+updates over the november build, your data is kept.
 
-- linux 6.6 kernel, walt scheduler kept for battery
-- new device trees, hyperos 3 common blobs, sky os2.0.210 blobs and firmware
-- smoother: zram lz4 + zstd recompression, mglru, tuned memory, faster boot
-- 90 hz, cutout and status bar set for sky
-- 3-button nav, gestures and back gesture
-- volte, vowifi and 5g carrier configs
-- vibration, audio and wifi fixes
-- built-in ota updates
-- security patch 2026-11-01
+- december security patch (2026-12-01)
+- linux 6.6.162, cass scheduler in place of qualcomm walt
+- new power hal (libperfmgr) tuned for it
+- smart charging: charge current follows battery temperature
+- touch: fixes for the screen not responding after waking, on novatek (nvt) panels
+- calls: the screen no longer goes black by itself. it now stays on, use the power button to turn it off
+- stronger vibration
 
-full notes: github.com/once-human/pixelos-sky/blob/main/releases/17/2026-11.md
+full notes: github.com/once-human/pixelos-sky/blob/main/releases/17/2026-12.md

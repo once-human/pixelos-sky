@@ -1,15 +1,15 @@
 [
   {
-    "datetime": 1795040041,
+    "datetime": 1798716067,
     "files": [
       {
-        "filename": "PixelOS_sky-17.0-20261118-2214.zip",
-        "os_patch_level": "2026-11-01",
+        "filename": "PixelOS_sky-17.0-20261231-1123.zip",
+        "os_patch_level": "2026-12-01",
         "os_sdk_level": 37,
-        "sha256": "70d32c234ed92141eee31e0983789986e9ce34cae9a977829bf063d4178fb4cc",
-        "size": 2370010767,
-        "url": "https://sourceforge.net/projects/pixelos-sky/files/17/2026-11/PixelOS_sky-17.0-20261118-2214.zip",
-        "ota_property_files": "payload_metadata.bin:4835:153278,payload.bin:4835:2370001191,payload_properties.txt:2370006084:156,apex_info.pb:2278:1542,care_map.pb:3867:921,metadata:69:677,metadata.pb:814:1416                        "
+        "sha256": "4790c33073e0f00bfb7e3e45e1e42c845f7dde873a1b8f13896553e06ad74bf9",
+        "size": 2373123185,
+        "url": "https://sourceforge.net/projects/pixelos-sky/files/17/2026-12/PixelOS_sky-17.0-20261231-1123.zip",
+        "ota_property_files": "payload_metadata.bin:4835:153330,payload.bin:4835:2373113609,payload_properties.txt:2373118502:156,apex_info.pb:2278:1542,care_map.pb:3867:921,metadata:69:677,metadata.pb:814:1416                        "
       }
     ],
     "type": "ci",
