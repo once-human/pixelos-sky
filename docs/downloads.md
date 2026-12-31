@@ -23,14 +23,15 @@ you only need one of the two zips.
 pixelos-sky/
 └── 17/                  pixelos 17 (android 17)
     ├── 2026-10/         one folder per monthly build
-    └── 2026-11/
-        ├── PixelOS_sky-17.0-20261118-2214-fastboot.zip
-        ├── PixelOS_sky-17.0-20261118-2214.zip
-        ├── PixelOS_sky-17.0-20261118-2214-recovery.img
+    ├── 2026-11/
+    └── 2026-12/
+        ├── PixelOS_sky-17.0-20261231-1123-fastboot.zip
+        ├── PixelOS_sky-17.0-20261231-1123.zip
+        ├── PixelOS_sky-17.0-20261231-1123-recovery.img
         └── SHA256SUMS
 ```
 
-same names everywhere: the sourceforge folder `17/2026-11` has its notes in [releases/17/2026-11.md](../releases/17/2026-11.md) and its own [release](https://github.com/once-human/pixelos-sky/releases) on github.
+same names everywhere: the sourceforge folder `17/2026-12` has its notes in [releases/17/2026-12.md](../releases/17/2026-12.md) and its own [release](https://github.com/once-human/pixelos-sky/releases) on github.
 
 ## check your download
 

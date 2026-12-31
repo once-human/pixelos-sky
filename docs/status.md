@@ -1,6 +1,6 @@
 # what works
 
-status for the latest build, `17.0-20261118-2214` (linux 6.6). no sim in my test phone, so calls and data are untested.
+status for the latest build, `17.0-20261231-1123` (linux 6.6). display, touch, wifi, camera, sound and calls were checked on this build. other "yes" rows are from the november build.
 
 | | |
 |---|---|
@@ -18,7 +18,8 @@ status for the latest build, `17.0-20261118-2214` (linux 6.6). no sim in my test
 | wifi | yes | |
 | hotspot | ? | |
 | bluetooth | yes | |
-| calls, sms | ? | |
+| calls | yes | the screen stays on, see known issues |
+| sms | ? | |
 | mobile data, 5g | ? | |
 | volte, vowifi | ? | |
 | dual sim | ? | |
@@ -28,7 +29,8 @@ status for the latest build, `17.0-20261118-2214` (linux 6.6). no sim in my test
 | earpiece, headphones | ? | |
 | vibration | yes | fixed in the november build |
 | gps | yes | |
-| sensors (rotation, proximity, light) | yes | |
+| sensors (rotation, light) | yes | |
+| proximity | no | off on purpose, see known issues |
 | ir blaster | ? | |
 | usb (file transfer, charging) | yes | |
 | encryption | yes | |
@@ -38,6 +40,7 @@ benchmarks: [performance](performance.md).
 
 ## known issues
 
+- the screen stays on during calls. sky has no real proximity sensor and the touchscreen one misfired, so it's off. use the power button to turn the screen off
 - coming from the october (5.10) build needs a clean install
 - the vibration can be missed once or twice in the first minute after boot
 
