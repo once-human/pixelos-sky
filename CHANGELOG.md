@@ -4,6 +4,16 @@ newest on top.
 
 ## pixelos 17
 
+### 2026-12 update | `17.0-20261231-2036`
+
+small update on top of the december build. tested on one phone so far, not in the updater yet. [notes](releases/17/2026-12-update.md)
+
+- linux 6.6.166, bore scheduler, bbrv3
+- shorter cpu boosts
+- graphics: speeds up sooner and keeps memory faster, may use a bit more battery
+- touch: more wake and recovery fixes for novatek nt36672c panels
+- kernel: clearing memory before reuse and soft lockup detection are off
+
 ### 2026-12 | `17.0-20261231-1123`
 
 updates over the november build without wiping. [notes](releases/17/2026-12.md)

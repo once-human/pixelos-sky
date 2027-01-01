@@ -21,14 +21,14 @@ unofficial pixelos for the **redmi 12 5g**, **poco m6 pro 5g** and **redmi note 
 | | |
 |---|---|
 | **rom** | pixelos 17 (android 17) |
-| **build** | `17.0-20261231-1123` |
+| **build** | `17.0-20261231-2036` |
 | **devices** | redmi 12 5g, poco m6 pro 5g, redmi note 12r (`sky`), any region |
 | **type** | user build, signed, selinux enforcing |
-| **kernel** | linux 6.6.162 |
+| **kernel** | linux 6.6.166 |
 | **firmware** | stock hyperos 2 ([details](docs/firmware.md)) |
 | **install** | fastboot or recovery, then ota updates in settings |
 | **google apps** | included |
-| **benchmarks** | october (5.10) build: geekbench 7: 810 / 2093, antutu 12: 685k ([details](docs/performance.md)) |
+| **benchmarks** | geekbench 7: 760 / 2054, antutu 12: 668k ([details](docs/performance.md)) |
 | **maintainer** | [once-human](https://github.com/once-human) |
 
 ## screenshots
@@ -56,7 +56,7 @@ flashed roms before? this is all you need. first time? follow the [full guide](d
 4. don't extract the zip, just run:
 
 ```bash
-fastboot -w update PixelOS_sky-17.0-20261231-1123-fastboot.zip
+fastboot -w update PixelOS_sky-17.0-20261231-2036-fastboot.zip
 ```
 
 reboots by itself. first boot takes 5 to 10 minutes.

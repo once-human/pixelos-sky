@@ -1,6 +1,6 @@
 # what works
 
-status for the latest build, `17.0-20261231-1123` (linux 6.6). display, touch, wifi, camera, sound and calls were checked on this build. other "yes" rows are from the november build.
+status for the latest build, `17.0-20261231-2036` (linux 6.6). display, touch, wifi, camera and sound were checked on this build, calls on `17.0-20261231-1123`. other "yes" rows are from the november build.
 
 | | |
 |---|---|

@@ -6,7 +6,22 @@ benchmarks on a redmi 12 5g, newest build on top.
 
 | build | geekbench 7 single | geekbench 7 multi | antutu 12 |
 |---|---|---|---|
+| pixelos 17, 2026-12 update | **760** | **2054** | **668,101** |
 | pixelos 17, 2026-10 | **810** | **2093** | **685,217** |
+
+## pixelos 17, 2026-12 update
+
+build `17.0-20261231-2036`, linux 6.6.166
+
+| antutu 12 | score | vs 2026-10 |
+|---|---|---|
+| cpu | 265,069 | -10% |
+| gpu (lite) | 34,529 | +1% |
+| mem | 200,114 | +17% |
+| ux | 168,389 | -9% |
+| **total** | **668,101** | **-2.5%** |
+
+geekbench 7.1.0, antutu v12.0.5, one run each on a fresh install. battery stayed at 35 c or below. no numbers for the november and first december builds.
 
 ## pixelos 17, 2026-10
 
