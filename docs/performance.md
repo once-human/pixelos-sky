@@ -21,7 +21,7 @@ build `17.0-20261231-2036`, linux 6.6.166
 | ux | 168,389 | -9% |
 | **total** | **668,101** | **-2.5%** |
 
-geekbench 7.1.0, antutu v12.0.5, one run each on a fresh install. battery stayed at 35 c or below. no numbers for the november and first december builds.
+geekbench 7.1.0, antutu v12.0.5, on a fresh install. a second geekbench run gave 765 / 2088. battery stayed at 35 c or below. no numbers for the november and first december builds.
 
 ## pixelos 17, 2026-10
 
