@@ -1,13 +1,13 @@
-## pixelos 17 | 17.0-20261231-1123
+## pixelos 17 | 17.0-20261231-2036
 
-updates over the november build, your data is kept.
+small update on top of the december build
 
-- december security patch (2026-12-01)
-- linux 6.6.162, cass scheduler in place of qualcomm walt
-- new power hal (libperfmgr) tuned for it
-- smart charging: charge current follows battery temperature
-- touch: fixes for the screen not responding after waking, on novatek (nvt) panels
-- calls: the screen no longer goes black by itself. it now stays on, use the power button to turn it off
-- stronger vibration
+- linux 6.6.166, bore scheduler, bbrv3
+- shorter cpu boosts
+- graphics: speeds up sooner and keeps memory faster, may use a bit more battery
+- touch: more wake and recovery fixes for novatek nt36672c panels
+- security patch 2026-12-01, same as before
 
-full notes: github.com/once-human/pixelos-sky/blob/main/releases/17/2026-12.md
+tested on one phone so far with a clean install. back up your data before updating.
+
+full notes: github.com/once-human/pixelos-sky/blob/main/releases/17/2026-12-update.md

@@ -6,7 +6,7 @@ newest on top.
 
 ### 2026-12 update | `17.0-20261231-2036`
 
-small update on top of the december build. tested on one phone so far, not in the updater yet. [notes](releases/17/2026-12-update.md)
+small update on top of the december build. tested on one phone so far with a clean install. [notes](releases/17/2026-12-update.md)
 
 - linux 6.6.166, bore scheduler, bbrv3
 - shorter cpu boosts
